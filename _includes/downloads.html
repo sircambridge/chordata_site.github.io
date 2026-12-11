@@ -1,0 +1,5 @@
+<div class="downloads">
+	{% if site.windows_url != "" %}<span class="button alt"><a href="{{ site.windows_url }}">Download for Windows</a></span>{% else %}<span class="soon">Windows: coming soon</span>{% endif %}
+	{% if site.android_url != "" %}<span class="button alt"><a href="{{ site.android_url }}">Get it on Android</a></span>{% else %}<span class="soon">Android: coming soon</span>{% endif %}
+	{% if site.ios_url != "" %}<span class="button alt"><a href="{{ site.ios_url }}">Get it on iPhone</a></span>{% else %}<span class="soon">iPhone: coming soon</span>{% endif %}
+</div>

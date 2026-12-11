@@ -60,3 +60,74 @@
 		flex-direction: row-reverse;
 	}
 }
+
+.downloads {
+	margin: 40px 0;
+
+	.button, .soon {
+		display: inline-block;
+		margin: 6px;
+	}
+
+	.button.alt a {
+		display: inline-block;
+		padding: 14px 28px;
+	}
+
+	.soon {
+		padding: 14px 28px;
+		border: 1px dashed rgba(255, 255, 255, 0.5);
+		border-radius: 3px;
+		opacity: .75;
+	}
+}
+
+.content section.mobile-apps {
+	background: #f5f5f5;
+	text-align: center;
+	padding: 100px 0;
+
+	.phones {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 28px;
+		margin-top: 50px;
+	}
+
+	figure {
+		margin: 0;
+		width: 220px;
+
+		img {
+			display: block;
+			width: 100%;
+			height: auto;
+			border: 6px solid #1c1c28;
+			border-radius: 28px;
+			box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+		}
+
+		figcaption {
+			margin-top: 14px;
+			font-size: .9em;
+		}
+	}
+}
+
+// A text block over a wide screenshot, for shots too wide for half a row.
+@media #{$desktop} {
+	.content section .container.flex.stacked {
+		flex-direction: column;
+
+		.text {
+			text-align: center;
+			max-width: 760px;
+			margin-bottom: 40px;
+		}
+
+		.image {
+			width: 100%;
+		}
+	}
+}
