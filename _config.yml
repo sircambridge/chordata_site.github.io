@@ -104,3 +104,8 @@ _comments:
   highlight: Emphasis the text
   color: The background colour used in the plan name and call to action.
   new_window: Open link in new window
+
+# App downloads. Leave a URL empty to show "coming soon" in its place.
+windows_url: https://walgreensbot.s3.amazonaws.com/algovue/AlgoVue.zip
+android_url: ""
+ios_url: ""
