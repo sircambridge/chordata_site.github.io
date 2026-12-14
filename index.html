@@ -50,6 +50,8 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 				<h2><strong>Backtest</strong> and compare</h2>
 				<p>See final value, annual return, Sharpe ratio and max drawdown, with your portfolio plotted against a benchmark. Check how the allocation changes over time and replay it day by day.</p>
 				<p>Turn on flow inspection in Settings, then hover over a date to see which If/Else branches were active.</p>
+				<p>Trades are simulated at the close of the day the signal fires, with 1 basis point of slippage on every trade, so the results stay close to what you could really get. You can switch to filling at the next open for a stricter test.</p>
+				<p>On your phone, a <strong>Next trade</strong> card shows what the strategy holds now and what it would buy or sell at the next close, and small &#9432; buttons explain each number and setting in plain words.</p>
 				<p>The backtest runs inside the app, and prices come from <a href="https://alpaca.markets/">Alpaca Markets</a>. Your strategies are saved on your device, not on our servers.</p>
 			</div>
 			<div class="image">
@@ -62,7 +64,7 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 		<div class="container flex stacked">
 			<div class="text editable">
 				<h2>Start from a <strong>sample</strong></h2>
-				<p>Browse dozens of ready-made strategies, from the classic 60/40 portfolio to commodity momentum and inflation hedges. Each one shows its backtested return and Sharpe ratio.</p>
+				<p>Browse dozens of ready-made strategies, from the classic 60/40 portfolio to commodity momentum, inflation hedges and leveraged rotations adapted from the community. Each one shows its backtested return and Sharpe ratio.</p>
 				<p>Open any of them in the editor and make it your own.</p>
 			</div>
 			<div class="image">
@@ -74,11 +76,11 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 	<section class="mobile-apps">
 		<div class="container">
 			<h2 class="editable">AlgoVue on <strong>Android</strong> and <strong>iPhone</strong></h2>
-			<p class="editable">The same app, laid out for your phone. Describe an idea, adjust the blocks, run the backtest and check the results wherever you are.</p>
+			<p class="editable">The same app, laid out for your phone in three tabs: Create, Studio and Library. Describe an idea, adjust the blocks, then pull up the results sheet to run the backtest and see what to hold next, wherever you are.</p>
 			<div class="phones">
-				<figure><img src="{{ site.baseurl }}/images/mobile-create.png" alt="AlgoVue on a phone: the Create tab" /><figcaption>Create</figcaption></figure>
+				<figure><img src="{{ site.baseurl }}/images/mobile-create.png" alt="AlgoVue on a phone: the Create tab with a strategy written from a plain-words idea" /><figcaption>Create</figcaption></figure>
 				<figure><img src="{{ site.baseurl }}/images/mobile-studio.png" alt="AlgoVue on a phone: the Studio tab with the strategy blocks" /><figcaption>Studio</figcaption></figure>
-				<figure><img src="{{ site.baseurl }}/images/mobile-results.png" alt="AlgoVue on a phone: the Results tab with the backtest" /><figcaption>Results</figcaption></figure>
+				<figure><img src="{{ site.baseurl }}/images/mobile-results.png" alt="AlgoVue on a phone: the results sheet with the backtest, the current holding and how trades are simulated" /><figcaption>Results sheet</figcaption></figure>
 				<figure><img src="{{ site.baseurl }}/images/mobile-library.png" alt="AlgoVue on a phone: the Library tab with sample strategies" /><figcaption>Library</figcaption></figure>
 			</div>
 		</div>
