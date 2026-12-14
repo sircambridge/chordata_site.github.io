@@ -107,5 +107,5 @@ _comments:
 
 # App downloads. Leave a URL empty to show "coming soon" in its place.
 windows_url: https://walgreensbot.s3.amazonaws.com/algovue/AlgoVue.zip
-android_url: ""
+android_url: https://walgreensbot.s3.amazonaws.com/algovue/AlgoVue.apk
 ios_url: "https://testflight.apple.com/join/J3Bhhcf4"
