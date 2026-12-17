@@ -9,8 +9,11 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 		<p class="subtext editable">Backtest it and see how it compares with a benchmark.</p>
 
 		{% include downloads.html %}
-		<div class="image">
-			<img src="{{ site.baseurl }}/images/desktop-composer.png" alt="AlgoVue on a wide screen: the Bonds, Bonds, Bonds strategy in the block editor, with its backtest results beside it" class=" editable" style="box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);"/>
+		<div class="phones">
+			<figure><img src="{{ site.baseurl }}/images/mobile-create.png" alt="AlgoVue on a phone: the Create tab turning a plain-words idea into a strategy sentence" /><figcaption>Create</figcaption></figure>
+			<figure><img src="{{ site.baseurl }}/images/mobile-studio.png" alt="AlgoVue on a phone: the Studio tab with an If condition, a top-3 filter and stock blocks" /><figcaption>Studio</figcaption></figure>
+			<figure><img src="{{ site.baseurl }}/images/mobile-results.png" alt="AlgoVue on a phone: the results sheet with the backtest, the current holding and how trades are simulated" /><figcaption>Results</figcaption></figure>
+			<figure><img src="{{ site.baseurl }}/images/mobile-discover.png" alt="AlgoVue on a phone: Discover shelves of sample strategies" /><figcaption>Discover</figcaption></figure>
 		</div>
 	</div>
 </section>
@@ -19,8 +22,19 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 	<section>
 		<div class="container flex stacked">
 			<div class="text editable">
+				<h2>On Windows, everything <strong>side by side</strong></h2>
+				<p>The same app spreads out on a wide screen: the blocks on the left and the backtest on the right, updating as you edit. Hover over a block for Copy, Delete and more, and over a chart to read any day.</p>
+			</div>
+			<div class="image">
+				<img src="{{ site.baseurl }}/images/desktop-composer.png" alt="AlgoVue on Windows: a strategy with an If condition, a top-3 filter and six tech stocks, with its backtest results beside it" class="screenshot editable" />
+			</div>
+		</div>
+	</section>
+	<section>
+		<div class="container flex stacked">
+			<div class="text editable">
 				<h2>Say what you want. Get a <strong>strategy</strong>.</h2>
-				<p>Type an idea like &ldquo;hold the 3 best performing big tech stocks, but hold gold when QQQ is below its 200-day average&rdquo;. AlgoVue turns it into a strategy and shows it as a sentence, so you can tap any part of it to change it.</p>
+				<p>Type an idea like &ldquo;when SPY is above its 200-day average, hold the 3 best performing big tech stocks; otherwise hold bonds and gold&rdquo;. AlgoVue turns it into a strategy and shows it as a sentence, so you can tap any part of it to change it.</p>
 				<p>You get a first backtest straight away, with annual return, Sharpe ratio and max drawdown. Then open it in the visual editor, ask for an explanation of the logic, or save it to your library.</p>
 				<p>The AI features use OpenAI. Add your own key in Settings.</p>
 			</div>
@@ -39,7 +53,7 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 				<p>Search thousands of stocks and ETFs, or ask the AI to explain or change the strategy from the bar above the blocks. With a mouse, hover a block for Copy, Delete and more.</p>
 			</div>
 			<div class="image">
-				<img src="{{ site.baseurl }}/images/desktop-tree.png" alt="The block editor showing nested weights, groups and If/Then conditions" class="screenshot editable" />
+				<img src="{{ site.baseurl }}/images/desktop-tree.png" alt="The block editor: an If condition on SPY, a top-3 filter by 60-day return and the stocks it ranks" class="screenshot editable" />
 			</div>
 		</div>
 	</section>
@@ -69,19 +83,6 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 			</div>
 			<div class="image">
 				<img src="{{ site.baseurl }}/images/desktop-library.png" alt="Discover shelves of sample strategies with their returns and Sharpe ratios" class="screenshot editable" />
-			</div>
-		</div>
-	</section>
-
-	<section class="mobile-apps">
-		<div class="container">
-			<h2 class="editable">AlgoVue on <strong>Android</strong> and <strong>iPhone</strong></h2>
-			<p class="editable">The same app, laid out for your phone in three tabs: Create, Studio and Library. Describe an idea, adjust the blocks, and the backtest updates by itself. Pull up the results sheet to see the numbers and what to hold next, wherever you are.</p>
-			<div class="phones">
-				<figure><img src="{{ site.baseurl }}/images/mobile-create.png" alt="AlgoVue on a phone: the Create tab with a strategy written from a plain-words idea" /><figcaption>Create</figcaption></figure>
-				<figure><img src="{{ site.baseurl }}/images/mobile-studio.png" alt="AlgoVue on a phone: the Studio tab with the strategy blocks" /><figcaption>Studio</figcaption></figure>
-				<figure><img src="{{ site.baseurl }}/images/mobile-results.png" alt="AlgoVue on a phone: the results sheet with the backtest, the current holding and how trades are simulated" /><figcaption>Results sheet</figcaption></figure>
-				<figure><img src="{{ site.baseurl }}/images/mobile-discover.png" alt="AlgoVue on a phone: Discover shelves of sample strategies" /><figcaption>Discover</figcaption></figure>
 			</div>
 		</div>
 	</section>
