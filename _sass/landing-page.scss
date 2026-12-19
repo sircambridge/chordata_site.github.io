@@ -64,6 +64,13 @@
 .downloads {
 	margin: 40px 0;
 
+	.download-note {
+		max-width: 640px;
+		margin: 16px auto 0;
+		font-size: 0.85em;
+		opacity: 0.85;
+	}
+
 	.button, .soon {
 		display: inline-block;
 		margin: 6px;
