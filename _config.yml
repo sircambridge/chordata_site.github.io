@@ -110,3 +110,8 @@ windows_url: https://walgreensbot.s3.amazonaws.com/algovue/AlgoVue.zip
 mac_url: https://walgreensbot.s3.amazonaws.com/algovue/AlgoVue-mac.zip
 android_url: https://walgreensbot.s3.amazonaws.com/algovue/AlgoVue.apk
 ios_url: "https://testflight.apple.com/join/J3Bhhcf4"
+
+# Who runs AlgoVue, and how to reach them (shown on the Terms and Privacy pages)
+owner: Gene Tsai
+contact_email: ""
+discord_url: https://discord.gg/uKZtMUUq7y
