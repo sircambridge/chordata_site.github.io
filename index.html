@@ -6,13 +6,13 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 		<h1 class="editable">Describe it in plain words. AlgoVue builds it and backtests it.</h1>
 		<p class="subtext editable">A no-code editor for algorithmic trading, on Windows, Mac, Android and iPhone.</p>
 		<p class="subtext editable">Turn a portfolio idea into a strategy you can edit block by block, with technical indicators and nested If/Else logic.</p>
-		<p class="subtext editable">Backtest it and see how it compares with a benchmark.</p>
+		<p class="subtext editable">Backtest it on years of market history and compare it with an index, a stock or another strategy.</p>
 
 		{% include downloads.html %}
 		<div class="phones">
 			<figure><img src="{{ site.baseurl }}/images/mobile-create.png" alt="AlgoVue on a phone: the Create tab turning a plain-words idea into a strategy sentence" /><figcaption>Create</figcaption></figure>
 			<figure><img src="{{ site.baseurl }}/images/mobile-studio.png" alt="AlgoVue on a phone: the Studio tab with an If condition, a top-3 filter and stock blocks" /><figcaption>Studio</figcaption></figure>
-			<figure><img src="{{ site.baseurl }}/images/mobile-results.png" alt="AlgoVue on a phone: the results sheet with the backtest, the current holding and how trades are simulated" /><figcaption>Results</figcaption></figure>
+			<figure><img src="{{ site.baseurl }}/images/mobile-results.png" alt="AlgoVue on a phone: the results sheet with the strategy plotted against SPY and QQQ, what it holds now and its recent performance" /><figcaption>Results</figcaption></figure>
 			<figure><img src="{{ site.baseurl }}/images/mobile-discover.png" alt="AlgoVue on a phone: Discover shelves of sample strategies" /><figcaption>Discover</figcaption></figure>
 		</div>
 	</div>
@@ -26,7 +26,7 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 				<p>The same app spreads out on a wide screen: the blocks on the left and the backtest on the right, updating as you edit. Hover over a block for Copy, Delete and more, and over a chart to read any day.</p>
 			</div>
 			<div class="image">
-				<img src="{{ site.baseurl }}/images/desktop-composer.png" alt="AlgoVue on Windows: a strategy with an If condition, a top-3 filter and six tech stocks, with its backtest results beside it" class="screenshot editable" />
+				<img src="{{ site.baseurl }}/images/desktop-composer.png" alt="AlgoVue on Windows: a strategy with an If condition, a top-3 filter and six tech stocks, with its backtest against SPY and QQQ beside it" class="screenshot editable" />
 			</div>
 		</div>
 	</section>
@@ -62,14 +62,27 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 		<div class="container flex">
 			<div class="text editable">
 				<h2><strong>Backtest</strong> and compare</h2>
-				<p>There is no Run button: the backtest reruns by itself whenever you change the strategy, and the results sit right beside the blocks. See final value, annual return, Sharpe ratio and max drawdown, with your portfolio plotted against SPY. Hover over the charts to see the value and holdings on any day.</p>
-				<p>Turn on flow inspection in Settings, then hover over a date to see which If/Else branches were active.</p>
-				<p>Trades are simulated at the close of the day the signal fires, with 1 basis point of slippage on every trade, so the results stay close to what you could really get. You can switch to filling at the next open for a stricter test.</p>
-				<p>A <strong>Next trade</strong> card shows what the strategy holds now and what it would buy or sell at the next close, and small &#9432; buttons explain each number and setting in plain words.</p>
+				<p>There is no Run button: the backtest reruns by itself whenever you change the strategy. See what $10,000 would have grown to, with the annual return, Sharpe ratio and max drawdown, over all available history or just the years you pick.</p>
+				<p>Choose what to measure it against: up to three benchmarks at once, from SPY and QQQ to any stock, ETF or another strategy. Hover over the chart to see every value on any day.</p>
+				<p>Trades are simulated at the close of the day the signal fires, with 1 basis point of slippage on every trade. You can switch to filling at the next open for a stricter test.</p>
 				<p>The backtest runs inside the app, and prices come from <a href="https://alpaca.markets/">Alpaca Markets</a>. Your strategies are saved on your device, not on our servers.</p>
 			</div>
 			<div class="image">
-				<img src="{{ site.baseurl }}/images/desktop-backtest.png" alt="Backtest results: portfolio value against SPY with a day readout, and holdings over time" class="screenshot editable" />
+				<img src="{{ site.baseurl }}/images/desktop-backtest.png" alt="Backtest results: final value, Sharpe ratio and max drawdown, with the strategy plotted against SPY and QQQ, and what it holds now" class="screenshot editable" />
+			</div>
+		</div>
+	</section>
+
+	<section>
+		<div class="container flex">
+			<div class="text editable">
+				<h2>What it holds <strong>now</strong>, and how it is doing</h2>
+				<p>A long backtest can hide a bad month. <strong>Recent performance</strong> shows how far the strategy is ahead of or behind each benchmark over the last day, week, month, 3 months and year, and how each current holding did.</p>
+				<p>A card shows what the strategy holds now and when it decides next, and <strong>Holdings over time</strong> shows what it held on every day of the backtest.</p>
+				<p>Turn on flow inspection in Settings, then hover over a date to see which If/Else branches were active. Small &#9432; buttons explain the numbers in plain words.</p>
+			</div>
+			<div class="image">
+				<img src="{{ site.baseurl }}/images/desktop-recent.png" alt="Recent performance against SPY and QQQ over periods from 1 day to 1 year, and how each current holding did" class="screenshot editable" />
 			</div>
 		</div>
 	</section>
