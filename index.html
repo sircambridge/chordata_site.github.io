@@ -7,12 +7,13 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 		<p class="subtext editable">A no-code editor for algorithmic trading, on Windows, Mac, Android and iPhone.</p>
 		<p class="subtext editable">Turn a portfolio idea into a strategy you can edit block by block, with technical indicators and nested If/Else logic.</p>
 		<p class="subtext editable">Backtest it on years of market history and compare it with an index, a stock or another strategy.</p>
+		<p class="research-only">For research only. AlgoVue does not give investment advice or place trades.</p>
 
 		{% include downloads.html %}
 		<div class="phones">
 			<figure><img src="{{ site.baseurl }}/images/mobile-create.png" alt="AlgoVue on a phone: the Create tab turning a plain-words idea into a strategy sentence" /><figcaption>Create</figcaption></figure>
 			<figure><img src="{{ site.baseurl }}/images/mobile-studio.png" alt="AlgoVue on a phone: the Studio tab with an If condition, a top-3 filter and stock blocks" /><figcaption>Studio</figcaption></figure>
-			<figure><img src="{{ site.baseurl }}/images/mobile-results.png" alt="AlgoVue on a phone: the results sheet with the strategy plotted against SPY and QQQ, what it holds now and its recent performance" /><figcaption>Results</figcaption></figure>
+			<figure><img src="{{ site.baseurl }}/images/mobile-results.png" alt="AlgoVue on a phone: the results sheet with the strategy plotted against SPY and QQQ, its simulated holdings and its recent performance" /><figcaption>Results</figcaption></figure>
 			<figure><img src="{{ site.baseurl }}/images/mobile-discover.png" alt="AlgoVue on a phone: Discover shelves of sample strategies" /><figcaption>Discover</figcaption></figure>
 		</div>
 	</div>
@@ -36,6 +37,7 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 				<h2>Say what you want. Get a <strong>strategy</strong>.</h2>
 				<p>Type an idea like &ldquo;when SPY is above its 200-day average, hold the 3 best performing big tech stocks; otherwise hold bonds and gold&rdquo;. AlgoVue turns it into a strategy and shows it as a sentence, so you can tap any part of it to change it.</p>
 				<p>You get a first backtest straight away, with annual return, Sharpe ratio and max drawdown. Then open it in the visual editor, ask for an explanation of the logic, or save it to your library.</p>
+				<p>The AI builds and explains simulated strategies. It does not give trading advice, and it won&rsquo;t tell you what to buy, sell or hold.</p>
 				<p>The AI features use OpenAI. Add your own key in Settings.</p>
 			</div>
 			<div class="image">
@@ -68,7 +70,7 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 				<p>The backtest runs inside the app, and prices come from <a href="https://alpaca.markets/">Alpaca Markets</a>. Your strategies are saved on your device, not on our servers.</p>
 			</div>
 			<div class="image">
-				<img src="{{ site.baseurl }}/images/desktop-backtest.png" alt="Backtest results: final value, Sharpe ratio and max drawdown, with the strategy plotted against SPY and QQQ, and what it holds now" class="screenshot editable" />
+				<img src="{{ site.baseurl }}/images/desktop-backtest.png" alt="Backtest results: final value, Sharpe ratio and max drawdown, with the strategy plotted against SPY and QQQ, and its simulated holdings" class="screenshot editable" />
 			</div>
 		</div>
 	</section>
@@ -76,13 +78,13 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 	<section>
 		<div class="container flex">
 			<div class="text editable">
-				<h2>What it holds <strong>now</strong>, and how it is doing</h2>
-				<p>A long backtest can hide a bad month. <strong>Recent performance</strong> shows how far the strategy is ahead of or behind each benchmark over the last day, week, month, 3 months and year, and how each current holding did.</p>
-				<p>A card shows what the strategy holds now and when it decides next, and <strong>Holdings over time</strong> shows what it held on every day of the backtest.</p>
+				<h2>Look closer at <strong>recent</strong> results</h2>
+				<p>A long backtest can hide a bad month. <strong>Recent performance</strong> shows how far the strategy is ahead of or behind each benchmark over the last day, week, month, 3 months and year, and how each simulated holding did.</p>
+				<p><strong>Simulated holdings</strong> shows what the simulation holds after the latest close and when it decides next, and <strong>Holdings over time</strong> shows what it held on every day of the backtest.</p>
 				<p>Turn on flow inspection in Settings, then hover over a date to see which If/Else branches were active. Small &#9432; buttons explain the numbers in plain words.</p>
 			</div>
 			<div class="image">
-				<img src="{{ site.baseurl }}/images/desktop-recent.png" alt="Recent performance against SPY and QQQ over periods from 1 day to 1 year, and how each current holding did" class="screenshot editable" />
+				<img src="{{ site.baseurl }}/images/desktop-recent.png" alt="Recent performance against SPY and QQQ over periods from 1 day to 1 year, and how each simulated holding did" class="screenshot editable" />
 			</div>
 		</div>
 	</section>
@@ -91,7 +93,7 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 		<div class="container flex stacked">
 			<div class="text editable">
 				<h2>Start from a <strong>sample</strong></h2>
-				<p>Browse dozens of ready-made strategies on colored shelves, from top picks and classic portfolios like 60/40 to steady, defensive and leveraged strategies adapted from the community. Each one shows its backtested return and Sharpe ratio.</p>
+				<p>Browse dozens of ready-made strategies on colored shelves, from featured samples and classic portfolios like 60/40 to steady, defensive and leveraged strategies adapted from the community. Each one shows its backtested return and Sharpe ratio. They are examples to study, not recommendations.</p>
 				<p>Open any of them in the editor and make it your own.</p>
 			</div>
 			<div class="image">
