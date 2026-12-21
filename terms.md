@@ -14,7 +14,7 @@ AlgoVue simulates investment strategies on past prices. It does not place trades
 
 ## Data and outside services
 
-Prices come from Alpaca Securities and may be late, incomplete or wrong. Ask AI answers come from OpenAI and can be wrong. AlgoVue is not made, endorsed or supported by Alpaca, OpenAI or Google. When you sign in with Alpaca or use your own keys, Alpaca's terms also apply. See the [Privacy Policy](/privacy/) for what is shared with these services.
+Prices come from Alpaca Securities and may be late, incomplete or wrong. Ask AI answers come from OpenAI or, if you sign in with OpenRouter, the model you pick there, and can be wrong. AlgoVue is not made, endorsed or supported by Alpaca, OpenAI, OpenRouter or Google. When you sign in with Alpaca or use your own keys, Alpaca's terms also apply. See the [Privacy Policy](/privacy/) for what is shared with these services.
 
 ## Fair use
 

@@ -20,15 +20,16 @@ AlgoVue is a free app made by {{ site.owner }} ("I"). This page says what the ap
 
 - **Strategy backup.** The app signs in to Google Firebase with an anonymous ID (no name, email or account) and keeps a copy of your strategies there, so only that install can read them.
 - **Price data from Alpaca.** The app asks Alpaca Securities for the prices your strategies need, using your Alpaca sign-in, your own key, or a shared key. If you sign in with Alpaca, Alpaca's own page handles your login. AlgoVue receives only a token that lets it read price data, never your password. AlgoVue asks only for price data on a paper (practice) account and never places trades.
-- **Ask AI.** When you use Ask AI, what you type and the strategy you are working on are sent to OpenAI to write an answer.
+- **Ask AI.** When you use Ask AI, what you type and the strategy you are working on are sent to write an answer: to OpenRouter and the model you picked if you signed in with OpenRouter, otherwise to OpenAI. Signing in with OpenRouter gives AlgoVue a key to your OpenRouter account, kept on your device. Some free models' providers may keep or learn from what you send; OpenRouter lists each one's policy.
 - **Usage counts.** The app sends Google Analytics a "page view" with a random ID made on your device, to count how many people use it. It sends nothing about your strategies.
 - **This website** uses Google Analytics to count visits.
 
-Each of these services handles data under its own privacy policy: [Google](https://policies.google.com/privacy), [Alpaca](https://alpaca.markets/disclosures), and [OpenAI](https://openai.com/policies/privacy-policy).
+Each of these services handles data under its own privacy policy: [Google](https://policies.google.com/privacy), [Alpaca](https://alpaca.markets/disclosures), [OpenAI](https://openai.com/policies/privacy-policy), and [OpenRouter](https://openrouter.ai/privacy).
 
 ## Your choices
 
-- Sign out of Alpaca in Settings to delete the sign-in from your device. You can also disconnect AlgoVue under Alpaca Connect in your Alpaca dashboard.
+- Sign out of Alpaca or OpenRouter in Settings to delete that sign-in from your device. You can also delete the AlgoVue key in your OpenRouter account.
+- You can also disconnect AlgoVue under Alpaca Connect in your Alpaca dashboard.
 - Uninstalling the app deletes what it stored on the device.
 - To have your backed-up strategies deleted, {% include contact-line.html %}.
 
