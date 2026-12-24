@@ -18,7 +18,7 @@ pricing_table:
         highlight: false
 
     call_to_action:
-      link: http://mysite.com?plan=basic
+      link: /
       text: Get started
   - name: Pro
     color: "#4a4a4a"
@@ -34,7 +34,7 @@ pricing_table:
       - text: ✅ Export strategy as python or Pine Script
         highlight: false
     call_to_action:
-      link: http://mysite.com?plan=pro
+      link: /
       text: Get started
   - name: Professional
     color: "#000000"
@@ -49,17 +49,8 @@ pricing_table:
       - text: 💰 Just kidding, its all just free right now 💰
         highlight: false
     call_to_action:
-      link: http://mysite.com?plan=professional
+      link: /
       text: Get started
-faq:
-  - question: What types of payment do you accept?
-    answer: Credit cards including MasterCard, Visa or American Express.
-  - question: Can I change my plan at a later time?
-    answer: Yes, you can upgrade and downgrade your plan at anytime.
-  - question: Do you offer pricing for nonprofit organizations?
-    answer: Yes, send us a message and we'll set you up on our nonprofit pricing.
-  - question: Questions?
-    answer: Contact us for any further questions at <a href="#">not an email@email.com</a>.
 ---
 <div class="plans">
 	{% for plan in page.pricing_table %}
@@ -77,15 +68,3 @@ faq:
 		</ul>
 	{% endfor %}
 </div>
-
-{% if page.faq %}
-	<h2>Pricing FAQ</h2>
-	<dl class="faq">
-		{% for item in page.faq %}
-			<div>
-				<dt>{{ item.question }}</dt>
-				<dd>{{ item.answer }}</dd>
-			</div>
-		{% endfor %}
-	</dl>
-{% endif %}

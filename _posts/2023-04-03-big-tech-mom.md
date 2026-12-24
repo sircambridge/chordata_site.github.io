@@ -3,7 +3,6 @@ date: 2023-04-03
 title: Trend Following
 categories:
   - examples
-author_staff_member: gene
 excerpt_separator: <!--more-->
 ---
 
