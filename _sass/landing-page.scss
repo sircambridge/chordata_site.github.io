@@ -64,14 +64,6 @@
 .downloads {
 	margin: 40px 0;
 
-	.download-note {
-		max-width: 640px;
-		margin: 16px auto 0;
-		color: #fff;
-		font-size: 0.85em;
-		opacity: 0.85;
-	}
-
 	.button, .soon {
 		display: inline-block;
 		margin: 6px;
@@ -90,10 +82,23 @@
 	}
 }
 
-.research-only {
-	margin: 24px auto 0;
-	text-align: center;
-	font-weight: bold;
+// Installing, and what AlgoVue is not: at the very bottom of the page.
+.fine-print {
+	max-width: 640px;
+	margin: 0 auto;
+
+	p {
+		margin: 12px 0 0;
+		color: #fff;
+		font-size: 14px;
+		line-height: 1.45;
+		opacity: 0.9;
+	}
+
+	a {
+		color: inherit;
+		text-decoration: underline;
+	}
 }
 
 // Phone screenshots at the top of the page.

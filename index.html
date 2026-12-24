@@ -5,9 +5,6 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 	<div class="text-container">
 		<h1 class="editable">Describe it in plain words. AlgoVue builds it and backtests it.</h1>
 		<p class="subtext editable">A no-code editor for algorithmic trading, on Windows, Mac, Android and iPhone.</p>
-		<p class="subtext editable">Turn a portfolio idea into a strategy you can edit block by block, with technical indicators and nested If/Else logic.</p>
-		<p class="subtext editable">Backtest it on years of market history and compare it with an index, a stock or another strategy.</p>
-		<p class="research-only">For research only. AlgoVue does not give investment advice or place trades.</p>
 
 		{% include downloads.html %}
 		<div class="phones">
@@ -117,5 +114,10 @@ description: Describe a trading strategy in plain words, edit it visually and ba
 	<section class="bottom-cta">
 		<h2 class="editable">Start <strong>experimenting</strong>  with your ideas, or <strong>browse</strong> dozens of sample strategies.</h2>
 		{% include downloads.html %}
+		<div class="fine-print">
+		{% if site.windows_url != "" %}<p>On Windows: open the installer, and AlgoVue keeps itself up to date from then on. If Windows says it protected your PC, choose <strong>More info</strong>, then <strong>Run anyway</strong>. Rather not install? <a href="{{ site.windows_zip_url }}">Get the zip</a>, which updates itself too.</p>{% endif %}
+		{% if site.mac_url != "" %}<p>On a Mac (macOS 12 or later): unzip it and move AlgoVue to Applications. The first time, macOS says it can&rsquo;t verify the app. Close that message, then choose <strong>Open Anyway</strong> in System Settings &rsaquo; Privacy &amp; Security.</p>{% endif %}
+			<p>For research only. AlgoVue does not give investment advice or place trades.</p>
+		</div>
 	</section>
 </div>
