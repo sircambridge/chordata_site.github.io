@@ -11,6 +11,9 @@
   - name: Discord
     link: https://discord.gg/uKZtMUUq7y
     new_window: true
+  - name: Facebook
+    link: https://www.facebook.com/algovue
+    new_window: true
   - name: RSS
     link: /feed.xml
     new_window: false
