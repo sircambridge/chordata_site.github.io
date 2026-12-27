@@ -1,6 +1,6 @@
 ---
 title: Terms of Use
-description: Last updated December 21, 2026
+description: Last updated December 26, 2026
 permalink: /terms/
 ---
 <style>.legal{max-width:720px;margin:0 auto;text-align:left}.legal h2{text-align:left;font-size:1.4em;margin-top:1.6em}.legal ul{padding-left:1.4em}.legal li{font-size:1rem;line-height:1.6;margin:.4em 0}</style>
@@ -14,7 +14,7 @@ AlgoVue simulates investment strategies on past prices. It does not place trades
 
 ## Data and outside services
 
-Prices come from Alpaca Securities and may be late, incomplete or wrong. Ask AI answers come from OpenAI or, if you sign in with OpenRouter, the model you pick there, and can be wrong. AlgoVue is not made, endorsed or supported by Alpaca, OpenAI, OpenRouter or Google. When you sign in with Alpaca or use your own keys, Alpaca's terms also apply. See the [Privacy Policy](/privacy/) for what is shared with these services.
+Prices come from Yahoo Finance or, if you use it instead, Alpaca Securities, and may be late, incomplete or wrong. Yahoo does not offer its prices as a service for apps like this one, so they can stop working at any time. They are for your personal use only. Ask AI answers come from OpenAI or, if you sign in with OpenRouter, the model you pick there, and can be wrong. AlgoVue is not made, endorsed or supported by Yahoo, Alpaca, OpenAI, OpenRouter or Google. When you sign in with Alpaca or use your own keys, Alpaca's terms also apply, and Yahoo's terms apply to prices from Yahoo Finance. See the [Privacy Policy](/privacy/) for what is shared with these services.
 
 ## Fair use
 
