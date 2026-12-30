@@ -1,0 +1,10 @@
+---
+title: 博客
+---
+
+<div class="text-container">
+	<ul class="blog-posts">
+		{% assign posts = site.posts_zh_cn | sort: 'date' | reverse %}
+		{% include list-posts.html posts=posts %}
+	</ul>
+</div>

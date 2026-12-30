@@ -1,10 +1,12 @@
 <!doctype html>
 
-<html lang="en">
+<html lang="{{ page.lang | default: 'en' }}">
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 
+		{% assign local = site.data.languages[page.lang] %}
+		{% include languages.html %}
 		{% seo %}
 		{% feed_meta %}
 
@@ -20,7 +22,10 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
-  gtag('config', '{{ site.google_analytics_key }}');
+  // After a redirect to the Chinese page, report the site the visitor really came from.
+  var cameFrom = null;
+  try { cameFrom = sessionStorage.getItem('came_from'); sessionStorage.removeItem('came_from'); } catch (e) {}
+  gtag('config', '{{ site.google_analytics_key }}', cameFrom === null ? {} : { page_referrer: cameFrom });
 </script>
 
 
@@ -30,7 +35,7 @@
 	<body>
 		<header>
 			<div class="container">
-				<div class="company-name"><a href="{{ site.baseurl }}/">
+				<div class="company-name"><a href="{{ site.baseurl }}{{ local.home }}/">
 					<!-- <img src="{{ site.baseurl }}/images/logo.svg" alt="Hydra Logo" width="95" height="33" /> -->
 <h4>AlgoVue</h4>
 				</a></div>
@@ -42,7 +47,8 @@
 			<div class="container">
 				<p class="editor-link"><a href="cloudcannon:collections/_data/footer.yml" class="btn"><strong>&#9998;</strong> Edit footer</a></p>
 				<div class="footer-columns">
-					{% for column in site.data.footer %}
+					{% assign footer = local.footer | default: site.data.footer %}
+					{% for column in footer %}
 					<ul class="footer-links">
 						{% for link in column.links %}
 							<li><a {% if link.new_window %}target="_blank"{% endif %} href="{% include relative-src.html src=link.link %}" {% if link.social_icon %}class="{{ link.social_icon }}-icon"{% endif %}>
@@ -54,8 +60,8 @@
 					</ul>
 					{% endfor %}
 				</div>
-				<p class="disclaimer">AlgoVue is a research and education tool. Its results are simulated from past prices, are not investment advice or a recommendation to buy or sell anything, and do not predict future returns.</p>
-				<p class="copyright">&copy; {{ site.time | date: '%Y' }} {{ site.owner }} • <a href="/terms/">Terms</a> &amp; <a href="/privacy/">Privacy</a> • <a href="https://cloudcannon.com/">Template by CloudCannon</a></p>
+				<p class="disclaimer">{{ local.words.disclaimer | default: 'AlgoVue is a research and education tool. Its results are simulated from past prices, are not investment advice or a recommendation to buy or sell anything, and do not predict future returns.' }}</p>
+				<p class="copyright">&copy; {{ site.time | date: '%Y' }} {{ site.owner }} • <a href="{{ local.home }}/terms/">{{ local.words.terms | default: 'Terms' }}</a>{{ local.words.and | default: ' &amp; ' }}<a href="{{ local.home }}/privacy/">{{ local.words.privacy | default: 'Privacy' }}</a> • <a href="https://cloudcannon.com/">{{ local.words.template | default: 'Template by CloudCannon' }}</a></p>
 			</div>
 		</footer>
 		<script>

@@ -1,0 +1,35 @@
+{% comment %}
+Links the languages of a page. A Chinese page has the English address with /zh (Traditional)
+or /zh-cn (Simplified) in front, and every Chinese page is in both.
+Sets en_path, zh_path and zh_cn_path; the last two are empty when a page has no Chinese version.
+{% endcomment %}
+{% if page.lang %}
+	{% assign prefix = site.data.languages[page.lang].home %}
+	{% assign en_path = page.url | remove_first: prefix %}
+	{% assign zh_path = '/zh' | append: en_path %}
+{% else %}
+	{% assign en_path = page.url %}
+	{% assign wanted = '/zh' | append: page.url %}
+	{% assign zh_path = '' %}
+	{% for other in site.pages %}{% if other.url == wanted %}{% assign zh_path = wanted %}{% endif %}{% endfor %}
+	{% for other in site.posts_zh %}{% if other.url == wanted %}{% assign zh_path = wanted %}{% endif %}{% endfor %}
+{% endif %}
+{% assign zh_cn_path = '' %}
+{% if zh_path != '' %}
+{% assign zh_cn_path = '/zh-cn' | append: en_path %}
+<link rel="alternate" hreflang="en" href="{{ en_path | absolute_url }}">
+<link rel="alternate" hreflang="zh-Hant" href="{{ zh_path | absolute_url }}">
+<link rel="alternate" hreflang="zh-Hans" href="{{ zh_cn_path | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ en_path | absolute_url }}">
+{% endif %}
+{% if zh_path != '' and page.lang == nil %}
+<script>
+{% include preferred-language.html %}
+// Someone who came from another page of this site is where they meant to be.
+var chinesePage = { 'zh': '{{ zh_path }}', 'zh-cn': '{{ zh_cn_path }}' }[preferredLanguage()];
+if (chinesePage && document.referrer.indexOf(location.origin + '/') !== 0) {
+	try { sessionStorage.setItem('came_from', document.referrer); } catch (e) {}
+	location.replace('{{ site.baseurl }}' + chinesePage + location.search + location.hash);
+}
+</script>
+{% endif %}

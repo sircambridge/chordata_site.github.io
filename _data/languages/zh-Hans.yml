@@ -1,0 +1,48 @@
+# Made from zh-Hant.yml by the app’s tool/simplify_site.dart. Edit that one.
+home: /zh-cn
+navigation:
+  - name: 价格
+    link: /zh-cn/pricing/
+  - name: 博客
+    link: /zh-cn/blog/
+  - name: 关于
+    link: /zh-cn/about/
+  - name: 联系我们
+    link: /zh-cn/contact/
+footer:
+  - links:
+      - name: 价格
+        link: /zh-cn/pricing/
+      - name: 博客
+        link: /zh-cn/blog/
+      - name: 关于
+        link: /zh-cn/about/
+      - name: 联系我们
+        link: /zh-cn/contact/
+  - links:
+      - name: Discord
+        link: https://discord.gg/uKZtMUUq7y
+        new_window: true
+      - name: Facebook
+        link: https://www.facebook.com/algovue
+        new_window: true
+words:
+  windows: 下载 Windows 版
+  windows_soon: Windows 版：即将推出
+  mac: 下载 Mac 版
+  mac_soon: Mac 版：即将推出
+  android: 下载 Android 版（APK）
+  android_soon: Android 版：即将推出
+  ios: 取得 iPhone 版
+  ios_soon: iPhone 版：即将推出
+  read_more: 继续阅读
+  disclaimer: AlgoVue 是研究与教育工具。所有结果都是以过去价格模拟而来，不是投资建议，也不是买卖任何标的的推荐，更不能预测未来收益。
+  terms: 使用条款
+  and: 与
+  privacy: 隐私政策
+  template: 模板由 CloudCannon 提供
+app_return:
+  title: 返回 AlgoVue
+  text: 请从 AlgoVue App 打开这个页面。
+  open: 打开 AlgoVue
+  by_hand: 如果 App 没有自动打开：

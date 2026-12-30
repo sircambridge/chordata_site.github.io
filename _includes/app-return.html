@@ -18,6 +18,17 @@
 	<p id="text">Open this page from the AlgoVue app.</p>
 	<a id="open" hidden>Open AlgoVue</a>
 	<script>
+		{% include preferred-language.html %}
+		var chinese = {
+			'zh': { lang: 'zh-Hant', words: {{ site.data.languages['zh-Hant'].app_return | jsonify }} },
+			'zh-cn': { lang: 'zh-Hans', words: {{ site.data.languages['zh-Hans'].app_return | jsonify }} }
+		}[preferredLanguage()], text = document.getElementById('text'), link = document.getElementById('open');
+		if (chinese) {
+			document.documentElement.lang = chinese.lang;
+			document.title = document.getElementById('title').textContent = chinese.words.title;
+			text.textContent = chinese.words.text;
+			link.textContent = chinese.words.open;
+		}
 		var from = new URLSearchParams(location.search), to = new URLSearchParams();
 		['code', 'state', 'error'].forEach(function (name) {
 			if (from.has(name)) to.set(name, from.get(name));
@@ -25,8 +36,7 @@
 		if (to.has('state') && (to.has('code') || to.has('error'))) {
 			var app = 'algovue://{{ include.app_path }}?' + to;
 			history.replaceState(null, '', location.pathname);
-			document.getElementById('text').textContent = 'If the app does not open by itself:';
-			var link = document.getElementById('open');
+			text.textContent = chinese ? chinese.words.by_hand : 'If the app does not open by itself:';
 			link.href = app;
 			link.hidden = false;
 			location.replace(app);

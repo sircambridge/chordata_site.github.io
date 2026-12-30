@@ -1,7 +1,8 @@
 <nav>
 	<a class="nav-toggle" id="open-nav" href="#">&#9776;</a>
 	<a class="editor-link btn" href="cloudcannon:collections/_data/navigation.yml" class="btn"><strong>&#9998;</strong> Edit navigation</a>
-	{% for link in site.data.navigation %}
+	{% assign navigation = site.data.languages[page.lang].navigation | default: site.data.navigation %}
+	{% for link in navigation %}
 		{% assign class = "" %}
 		{% if link.highlight %}
 			{% assign class = class | append: " highlight" %}
@@ -12,4 +13,8 @@
 		{% endif %}
 		<a href="{% include relative-src.html src=link.link %}" class="{{ class }}" {% if link.new_window %}target="_blank"{% endif %}>{{ link.name }}</a>
 	{% endfor %}
+	{% comment %}Choosing a language here is remembered, so the redirect in languages.html leaves it alone.{% endcomment %}
+	{% unless page.lang == nil %}<a href="{{ site.baseurl }}{{ en_path }}" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a>{% endunless %}
+	{% unless page.lang == 'zh-Hant' %}<a href="{{ site.baseurl }}{{ zh_path | default: '/zh/' }}" lang="zh-Hant" hreflang="zh-Hant" onclick="try{localStorage.setItem('lang','zh')}catch(e){}">繁體中文</a>{% endunless %}
+	{% unless page.lang == 'zh-Hans' %}<a href="{{ site.baseurl }}{{ zh_cn_path | default: '/zh-cn/' }}" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-cn')}catch(e){}">简体中文</a>{% endunless %}
 </nav>

@@ -1,0 +1,113 @@
+---
+layout: default
+title: 不用寫程式的策略編輯器
+description: 用一般的話描述交易策略，以視覺化方式編輯，再用過去價格回測。不用寫程式的演算法交易編輯器，支援 Windows、Mac、Android 和 iPhone。
+---
+<section class="hero">
+	<div class="text-container">
+		<h1 class="editable">用一般的話說出想法，AlgoVue 幫你建好策略並回測。</h1>
+		<p class="subtext editable">不用寫程式的演算法交易編輯器，支援 Windows、Mac、Android 和 iPhone。</p>
+
+		{% include downloads.html %}
+		<div class="phones">
+			<figure><img src="{{ site.baseurl }}/images/zh/mobile-create.png" alt="手機上的 AlgoVue：「點子」分頁把一段描述變成策略句子" /><figcaption>點子</figcaption></figure>
+			<figure><img src="{{ site.baseurl }}/images/zh/mobile-studio.png" alt="手機上的 AlgoVue：「工作室」分頁，有一個「如果」條件、前 3 名篩選和股票區塊" /><figcaption>工作室</figcaption></figure>
+			<figure><img src="{{ site.baseurl }}/images/zh/mobile-results.png" alt="手機上的 AlgoVue：回測結果，策略與 SPY、QQQ 的走勢比較、模擬持股和近期表現" /><figcaption>結果</figcaption></figure>
+			<figure><img src="{{ site.baseurl }}/images/zh/mobile-discover.png" alt="手機上的 AlgoVue：「探索」分頁裡一排排的範例策略" /><figcaption>探索</figcaption></figure>
+		</div>
+	</div>
+</section>
+
+<div class="content">
+	<section>
+		<div class="container flex stacked">
+			<div class="text editable">
+				<h2>在 Windows 和 Mac 上，全部<strong>並排顯示</strong></h2>
+				<p>同一個 App，在寬螢幕上會自動展開：左邊是區塊，右邊是回測，一邊編輯一邊更新。把滑鼠移到區塊上，就會出現複製、刪除等選項；移到圖表上，可以查看任何一天的數值。</p>
+			</div>
+			<div class="image">
+				<img src="{{ site.baseurl }}/images/zh/desktop-composer.png" alt="Windows 上的 AlgoVue：策略包含一個「如果」條件、前 3 名篩選和六檔科技股，旁邊是與 SPY、QQQ 比較的回測" class="screenshot editable" />
+			</div>
+		</div>
+	</section>
+	<section>
+		<div class="container flex stacked">
+			<div class="text editable">
+				<h2>說出你要的，就能得到<strong>策略</strong></h2>
+				<p>輸入一個想法，例如「SPY 高於 200 日均線時，持有表現最好的 3 檔大型科技股，否則持有債券和黃金」。AlgoVue 會把它變成策略，並用一句話呈現，點一下句子的任何部分就能修改。</p>
+				<p>馬上就能看到第一次回測，包括年化報酬率、夏普值和最大回撤。接著可以在視覺化編輯器中開啟、請 AI 說明策略邏輯，或存進你的策略庫。</p>
+				<p>AI 只負責建立和說明模擬策略。它不提供交易建議，也不會告訴你該買進、賣出或持有什麼。</p>
+				<p>AI 功能使用 OpenAI，請在設定中加入你自己的金鑰。</p>
+			</div>
+			<div class="image">
+				<img src="{{ site.baseurl }}/images/zh/desktop-create.png" alt="AlgoVue 的「點子」頁面：一段描述變成可以編輯的句子，並附上回測預覽" class="screenshot editable" />
+			</div>
+		</div>
+	</section>
+
+	<section>
+		<div class="container flex">
+			<div class="text editable">
+				<h2>用<strong>視覺化編輯器</strong>調整細節</h2>
+				<p>用區塊組出策略：權重、群組、篩選，以及根據技術指標判斷的<strong>若／則</strong>條件。</p>
+				<p>可以做投資組合再平衡、<a href="{{ site.baseurl }}/zh/examples/2023/04/03/coke/">配對交易</a>、<a href="{{ site.baseurl }}/zh/examples/2023/04/03/buy-the-dips-nasdaq/">逢低買進</a>等策略。資金可以平均分配、按百分比分配，或按波動率反比分配。</p>
+				<p>搜尋數千檔美股和 ETF，或在區塊上方的輸入列請 AI 說明或修改策略。</p>
+			</div>
+			<div class="image">
+				<img src="{{ site.baseurl }}/images/zh/desktop-tree.png" alt="區塊編輯器：以 SPY 為準的「如果」條件、依 60 日報酬率挑前 3 名的篩選，以及參與排名的股票" class="screenshot editable" />
+			</div>
+		</div>
+	</section>
+
+	<section>
+		<div class="container flex">
+			<div class="text editable">
+				<h2><strong>回測</strong>與比較</h2>
+				<p>沒有「執行」按鈕：只要修改策略，回測就會自動重跑。看看 10,000 美元會變成多少，以及年化報酬率、夏普值和最大回撤。可以使用全部歷史資料，也可以只看你選的年份。</p>
+				<p>比較對象由你決定：最多同時三個基準，可以是 SPY、QQQ、任何股票或 ETF，也可以是另一個策略。把滑鼠移到圖表上，就能看到任何一天的所有數值。</p>
+				<p>模擬交易以訊號出現當天的收盤價成交，每筆交易計入 1 個基點（0.01%）的滑價。想要更嚴格的測試，可以改成隔天開盤成交。</p>
+				<p>回測直接在 App 裡執行。價格來自 Yahoo Finance，不需要帳號；也可以在設定中改用 <a href="https://alpaca.markets/">Alpaca Markets</a>。你的策略存在自己的裝置上，不是存在我們的伺服器。</p>
+			</div>
+			<div class="image">
+				<img src="{{ site.baseurl }}/images/zh/desktop-backtest.png" alt="回測結果：最終價值、夏普值和最大回撤，策略與 SPY、QQQ 的走勢比較，以及模擬持股" class="screenshot editable" />
+			</div>
+		</div>
+	</section>
+
+	<section>
+		<div class="container flex">
+			<div class="text editable">
+				<h2>仔細看看<strong>近期</strong>結果</h2>
+				<p>長期回測可能會掩蓋表現不好的一個月。<strong>近期表現</strong>顯示策略在最近一天、一週、一個月、三個月和一年領先或落後各個基準多少，以及每檔模擬持股的表現。</p>
+				<p><strong>模擬持股</strong>顯示最近一次收盤後模擬持有什麼、下次何時決定；<strong>持股變化</strong>顯示回測期間每一天持有什麼。</p>
+				<p>在設定中開啟流程檢視，再把滑鼠移到某個日期，就能看到當天哪些「若／否則」分支生效。小小的 &#9432; 按鈕會用白話解釋每個數字。</p>
+			</div>
+			<div class="image">
+				<img src="{{ site.baseurl }}/images/zh/desktop-recent.png" alt="從 1 天到 1 年，與 SPY、QQQ 比較的近期表現，以及每檔模擬持股的表現" class="screenshot editable" />
+			</div>
+		</div>
+	</section>
+
+	<section>
+		<div class="container flex stacked">
+			<div class="text editable">
+				<h2>從<strong>範例</strong>開始</h2>
+				<p>在彩色分類中瀏覽數十個現成策略：從精選範例、60/40 這類經典投資組合，到改編自社群的穩健型、防禦型和槓桿型策略。每一個都附上回測報酬率和夏普值。這些是供研究的例子，不是推薦。</p>
+				<p>在編輯器中打開任何一個，改成你自己的版本。</p>
+			</div>
+			<div class="image">
+				<img src="{{ site.baseurl }}/images/zh/desktop-library.png" alt="「探索」頁面的範例策略，附上報酬率和夏普值" class="screenshot editable" />
+			</div>
+		</div>
+	</section>
+
+	<section class="bottom-cta">
+		<h2 class="editable">開始用你的想法做<strong>實驗</strong>，或<strong>瀏覽</strong>數十個範例策略。</h2>
+		{% include downloads.html %}
+		<div class="fine-print">
+		{% if site.windows_url != "" %}<p>Windows：打開安裝程式，之後 AlgoVue 會自動更新。如果 Windows 顯示已保護您的電腦，請選擇<strong>其他資訊</strong>，再選擇<strong>仍要執行</strong>。不想安裝嗎？<a href="{{ site.windows_zip_url }}">下載 zip 檔</a>，它也會自動更新。</p>{% endif %}
+		{% if site.mac_url != "" %}<p>Mac（macOS 12 或以上版本）：解壓縮後，把 AlgoVue 移到「應用程式」。第一次打開時，macOS 會說無法驗證這個 App。請關閉訊息，再到「系統設定」&rsaquo;「隱私權與安全性」選擇<strong>強制打開</strong>。</p>{% endif %}
+			<p>僅供研究。AlgoVue 不提供投資建議，也不會下單交易。</p>
+		</div>
+	</section>
+</div>

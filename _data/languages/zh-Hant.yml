@@ -1,0 +1,50 @@
+# Everything in the templates that a Chinese page says. Its pages are in zh/ and _posts_zh/.
+# zh-Hans.yml, zh-cn/ and _posts_zh_cn/ are made from these by the app's
+# tool/simplify_site.dart: edit the Traditional and run it again.
+home: /zh
+navigation:
+  - name: 價格
+    link: /zh/pricing/
+  - name: 部落格
+    link: /zh/blog/
+  - name: 關於
+    link: /zh/about/
+  - name: 聯絡我們
+    link: /zh/contact/
+footer:
+  - links:
+      - name: 價格
+        link: /zh/pricing/
+      - name: 部落格
+        link: /zh/blog/
+      - name: 關於
+        link: /zh/about/
+      - name: 聯絡我們
+        link: /zh/contact/
+  - links:
+      - name: Discord
+        link: https://discord.gg/uKZtMUUq7y
+        new_window: true
+      - name: Facebook
+        link: https://www.facebook.com/algovue
+        new_window: true
+words:
+  windows: 下載 Windows 版
+  windows_soon: Windows 版：即將推出
+  mac: 下載 Mac 版
+  mac_soon: Mac 版：即將推出
+  android: 下載 Android 版（APK）
+  android_soon: Android 版：即將推出
+  ios: 取得 iPhone 版
+  ios_soon: iPhone 版：即將推出
+  read_more: 繼續閱讀
+  disclaimer: AlgoVue 是研究與教育工具。所有結果都是以過去價格模擬而來，不是投資建議，也不是買賣任何標的的推薦，更不能預測未來報酬。
+  terms: 使用條款
+  and: 與
+  privacy: 隱私權政策
+  template: 範本由 CloudCannon 提供
+app_return:
+  title: 返回 AlgoVue
+  text: 請從 AlgoVue App 開啟這個頁面。
+  open: 開啟 AlgoVue
+  by_hand: 如果 App 沒有自動開啟：

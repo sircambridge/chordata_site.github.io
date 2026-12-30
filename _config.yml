@@ -30,6 +30,15 @@ paginate: 10
 paginate_path: "/blog/:num/"
 permalink: pretty
 
+# Chinese: Traditional pages are in zh/ and blog posts in _posts_zh/; Simplified in zh-cn/ and
+# _posts_zh_cn/, made from the Traditional (see _data/languages/zh-Hant.yml). Each has the address
+# of its English version with /zh or /zh-cn in front: _includes/languages.html pairs them by it.
+collections:
+  posts_zh:
+    output: true
+  posts_zh_cn:
+    output: true
+
 defaults:
   - scope:
       path: ""
@@ -44,6 +53,30 @@ defaults:
       path: ""
     values:
       layout: "page"
+  - scope:
+      path: "zh"
+    values:
+      lang: zh-Hant
+      locale: zh_TW
+  - scope:
+      path: ""
+      type: "posts_zh"
+    values:
+      layout: "post"
+      lang: zh-Hant
+      locale: zh_TW
+  - scope:
+      path: "zh-cn"
+    values:
+      lang: zh-Hans
+      locale: zh_CN
+  - scope:
+      path: ""
+      type: "posts_zh_cn"
+    values:
+      layout: "post"
+      lang: zh-Hans
+      locale: zh_CN
   - scope:
       path: "index.html"
     values:

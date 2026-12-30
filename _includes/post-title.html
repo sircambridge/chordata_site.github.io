@@ -1,8 +1,12 @@
 <p class="post-details">
+	{% if page.lang %}
+	<span class="post-date">{{ include.post.date | date: "%Y 年 %-m 月 %-d 日" }}</span>
+	{% else %}
 	{% for category in include.post.categories %}
 		<span class="blog-filter">
 			<a href="{{ site.baseurl }}/category/{{ category | slugify }}/">{{ category | capitalize }}</a>
 		</span>
 	{% endfor %}
 	<span class="post-date">{{ include.post.date | date: "%B %d, %Y" }}</span>
+	{% endif %}
 </p>

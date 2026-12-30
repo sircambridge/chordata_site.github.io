@@ -11,6 +11,14 @@ body {
 	font-family: "San Francisco", "Helvetica Neue", "Helvetica", "Arial";
 }
 
+html:lang(zh-Hant) body {
+	font-family: "San Francisco", "Helvetica Neue", "Helvetica", "Arial", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif;
+}
+
+html:lang(zh-Hans) body {
+	font-family: "San Francisco", "Helvetica Neue", "Helvetica", "Arial", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
+}
+
 a {
 	color: #00a4ca;
 	text-decoration: none;
@@ -51,4 +59,15 @@ p, address {
 	margin-bottom: 20px;
 	font-weight: 300;
 	line-height: 1.4em;
+}
+
+// Chinese characters are too thin to read easily at the light weight used for English.
+html:lang(zh) {
+	h1, h2, p, address {
+		font-weight: 400;
+	}
+
+	h1, h2 {
+		text-wrap: balance;
+	}
 }

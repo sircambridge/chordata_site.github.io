@@ -1,0 +1,16 @@
+// 'zh' (Traditional), 'zh-cn' (Simplified) or 'en': what the visitor chose here, or else the first
+// of these their device asks for. The app decides the same way (languageFor in its l10n.dart).
+function preferredLanguage() {
+	try {
+		var chosen = localStorage.getItem('lang');
+		if (chosen) return chosen;
+	} catch (e) {}
+	var wanted = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+	for (var i = 0; i < wanted.length; i++) {
+		if (/^zh-hans\b/i.test(wanted[i])) return 'zh-cn';
+		if (/^zh-(hant|tw|hk|mo)\b/i.test(wanted[i])) return 'zh';
+		if (/^zh\b/i.test(wanted[i])) return 'zh-cn';
+		if (/^en\b/i.test(wanted[i])) return 'en';
+	}
+	return 'en';
+}
