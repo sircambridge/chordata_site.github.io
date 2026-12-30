@@ -17,7 +17,8 @@ layout: page
 		<span class="blog-filter cross"><a href="{{ site.baseurl }}/blog/">{{ page.title | capitalize }}</a></span>
 	</div>
 
+	{% assign posts = site.categories[page.category] %}
 	<ul class="blog-posts">
-		{% include list-posts.html posts=page.posts %}
+		{% include list-posts.html posts=posts %}
 	</ul>
 </div>
