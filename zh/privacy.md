@@ -1,6 +1,6 @@
 ---
 title: 隱私權政策
-description: 最後更新：2026 年 12 月 26 日
+description: 最後更新：2026 年 12 月 30 日
 ---
 <style>.legal{max-width:720px;margin:0 auto;text-align:left}.legal h2{text-align:left;font-size:1.4em;margin-top:1.6em}.legal ul{padding-left:1.4em}.legal li{font-size:1rem;line-height:1.6;margin:.4em 0}</style>
 <div class="legal" markdown="1">
@@ -21,8 +21,9 @@ AlgoVue 是由 {{ site.owner }}（以下稱「我」）製作的免費 App。本
 
 - **策略備份。** App 以匿名 ID 登入 Google Firebase（沒有姓名、電子郵件或帳號），並在那裡保存一份你的策略，因此只有該次安裝的 App 能讀取。
 - **來自 Yahoo Finance 的價格資料。** 除非你使用 Alpaca，否則 App 會直接向 Yahoo Finance 索取策略所需的價格。Yahoo 會看到查詢了哪些代號，以及你的網路位址。App 不會傳送姓名、帳號或 ID，也不會傳送你的策略。
-- **來自 Alpaca 的價格資料。** 如果你在設定中選擇 Alpaca，或已經在 App 中使用自己的 Alpaca 帳號，App 會改向 Alpaca Securities 索取價格，使用你的 Alpaca 登入、你自己的金鑰，或共用金鑰。Alpaca 會看到查詢了哪些代號，以及你的網路位址。如果你以 Alpaca 登入，登入過程由 Alpaca 自己的頁面處理。AlgoVue 只會收到可以讀取價格資料的權杖，不會收到你的密碼。AlgoVue 只要求讀取模擬（練習）帳戶的價格資料，從不下單交易。
-- **詢問 AI。** 使用「詢問 AI」時，你輸入的內容和正在編輯的策略會傳送出去以產生回答：如果你以 OpenRouter 登入，會傳給 OpenRouter 和你選擇的模型；否則傳給 OpenAI。以 OpenRouter 登入後，AlgoVue 會取得你 OpenRouter 帳號的一把金鑰，並存在你的裝置上。部分免費模型的供應商可能會保留你傳送的內容或用來訓練，OpenRouter 列有各家的政策。
+- **來自 Alpaca 的價格資料。** 如果你在設定中選擇 Alpaca，或已經在 App 中使用自己的 Alpaca 帳號，App 會改向 Alpaca Securities 索取價格，使用你的 Alpaca 登入或你自己的金鑰。Alpaca 會看到查詢了哪些代號，以及你的網路位址。如果你以 Alpaca 登入，登入過程由 Alpaca 自己的頁面處理。最後一步會經過 AlgoVue 在 Google Firebase 上的伺服器，伺服器不會保留任何內容。AlgoVue 只會收到可以讀取價格資料的權杖，不會收到你的密碼；權杖存在你的裝置上。AlgoVue 只要求讀取模擬（練習）帳戶的價格資料，從不下單交易。
+- **詢問 AI。** 使用「詢問 AI」時，你輸入的內容和正在編輯的策略會傳送出去以產生回答：如果你以 OpenRouter 登入，會傳給 OpenRouter 和你選擇的模型；如果你使用自己的 OpenAI 金鑰，會傳給 OpenAI；如果使用 App 附贈的免費請求，則會經由 AlgoVue 的伺服器傳給 OpenAI。以 OpenRouter 登入後，AlgoVue 會取得你 OpenRouter 帳號的一把金鑰，並存在你的裝置上。部分免費模型的供應商可能會保留你傳送的內容或用來訓練，OpenRouter 列有各家的政策。
+- **免費 AI 請求。** AlgoVue 的伺服器在 Google Firebase 上運作。伺服器會轉送你傳送的內容，但不會儲存。為了控管免費請求的額度，伺服器會以該次安裝的匿名 ID 計算次數，並以打亂後的網路位址計算每天的次數。Google 也會記錄每次請求的時間和網路位址，保留約 30 天。
 - **使用統計。** App 會告訴 Google Analytics 你使用了哪些畫面和功能，以及是否成功，例如：執行了回測、開啟了哪個內建範例、請 AI 做了修改，或發生了某種錯誤。這些資料附有在你裝置上產生的隨機 ID、你的系統、App 版本，以及 Google 根據網路位址推算的大略位置。其中絕不包含你自己的策略或其名稱、策略中的代號、你輸入的內容或你的金鑰。你可以在設定的「隱私權」中關閉。
 - **這個網站**使用 Google Analytics 計算造訪次數。
 

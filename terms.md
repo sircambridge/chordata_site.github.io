@@ -18,7 +18,7 @@ Prices come from Yahoo Finance or, if you use it instead, Alpaca Securities, and
 
 ## Fair use
 
-Don't use AlgoVue to copy, resell or redistribute market data. Don't try to take the app's shared keys, or use them outside the app. Don't overload or attack the app or the services it relies on.
+Don't use AlgoVue to copy, resell or redistribute market data. Don't use AlgoVue's server or its free AI requests outside the app, or try to get around their limits. Don't overload or attack the app or the services it relies on.
 
 ## No warranty
 
